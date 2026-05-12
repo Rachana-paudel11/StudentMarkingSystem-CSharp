@@ -1,0 +1,4 @@
+
+New student's record: 
+Student Number: rupesh
+Student Number: 98410003

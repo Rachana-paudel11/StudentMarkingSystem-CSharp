@@ -1,0 +1,46 @@
+
+New student's record: 
+Student Number: Tiger
+Student Number: 67073945
+
+Adding marks: 
+Marks for 1.Module: 45
+Marks for 2.Module: 56
+Marks for 3.Module: 54
+Marks for 4.Module: 67
+Marks for 5.Module: 57
+Marks for 6.Module: 58
+
+Total Marks: 337
+Average Marks: 56.166666666666664
+Status Marks: Pass
+
+Updated marks: 
+Updated Marks for 1.Module: 45
+Updated Marks for 2.Module: 6
+Updated Marks for 3.Module: 78
+Updated Marks for 4.Module: 67
+Updated Marks for 5.Module: 56
+Updated Marks for 6.Module: 89
+Updated Marks for 7.Module: 0
+Updated Marks for 8.Module: 0
+Updated Marks for 9.Module: 0
+
+Updated Total Marks: 341
+Updated Average Marks: 37.888888888888886
+Updated Status Marks: Fail
+
+Updated marks: 
+Updated Marks for 1.Module: 23
+Updated Marks for 2.Module: 45
+Updated Marks for 3.Module: 67
+Updated Marks for 4.Module: 89
+Updated Marks for 5.Module: 78
+Updated Marks for 6.Module: 89
+Updated Marks for 7.Module: 0
+Updated Marks for 8.Module: 0
+Updated Marks for 9.Module: 0
+
+Updated Total Marks: 391
+Updated Average Marks: 43.44444444444444
+Updated Status Marks: Pass

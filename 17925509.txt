@@ -1,0 +1,19 @@
+
+New student's record: 
+Student Number: Kelly
+Student Number: 17925509
+
+Adding marks: 
+Marks for 1.Module: 67
+Marks for 2.Module: 56
+Marks for 3.Module: 45
+Marks for 4.Module: 67
+Marks for 5.Module: 87
+Marks for 6.Module: 67
+Marks for 7.Module: 77
+Marks for 8.Module: 66
+Marks for 9.Module: 76
+
+Total Marks: 608
+Average Marks: 67.55555555555556
+Status Marks: Pass

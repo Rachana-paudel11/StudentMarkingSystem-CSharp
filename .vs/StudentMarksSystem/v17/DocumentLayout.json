@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ISMT programming\\C#\\StudentMarksSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED88EC0-13CB-4054-A44C-2F23C0DFFF1A}|StudentMarksSystem\\StudentMarksSystem.csproj|d:\\ismt programming\\c#\\studentmarkssystem\\studentmarkssystem\\savestudentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED88EC0-13CB-4054-A44C-2F23C0DFFF1A}|StudentMarksSystem\\StudentMarksSystem.csproj|solutionrelative:studentmarkssystem\\savestudentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED88EC0-13CB-4054-A44C-2F23C0DFFF1A}|StudentMarksSystem\\StudentMarksSystem.csproj|d:\\ismt programming\\c#\\studentmarkssystem\\studentmarkssystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED88EC0-13CB-4054-A44C-2F23C0DFFF1A}|StudentMarksSystem\\StudentMarksSystem.csproj|solutionrelative:studentmarkssystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED88EC0-13CB-4054-A44C-2F23C0DFFF1A}|StudentMarksSystem\\StudentMarksSystem.csproj|d:\\ismt programming\\c#\\studentmarkssystem\\studentmarkssystem\\inputdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED88EC0-13CB-4054-A44C-2F23C0DFFF1A}|StudentMarksSystem\\StudentMarksSystem.csproj|solutionrelative:studentmarkssystem\\inputdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ED88EC0-13CB-4054-A44C-2F23C0DFFF1A}|StudentMarksSystem\\StudentMarksSystem.csproj|d:\\ismt programming\\c#\\studentmarkssystem\\studentmarkssystem\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ED88EC0-13CB-4054-A44C-2F23C0DFFF1A}|StudentMarksSystem\\StudentMarksSystem.csproj|solutionrelative:studentmarkssystem\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 375,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InputDetails.cs",
+              "DocumentMoniker": "D:\\ISMT programming\\C#\\StudentMarksSystem\\StudentMarksSystem\\InputDetails.cs",
+              "RelativeDocumentMoniker": "StudentMarksSystem\\InputDetails.cs",
+              "ToolTip": "D:\\ISMT programming\\C#\\StudentMarksSystem\\StudentMarksSystem\\InputDetails.cs",
+              "RelativeToolTip": "StudentMarksSystem\\InputDetails.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAqwAYBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T11:36:24.073Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ISMT programming\\C#\\StudentMarksSystem\\StudentMarksSystem\\Program.cs",
+              "RelativeDocumentMoniker": "StudentMarksSystem\\Program.cs",
+              "ToolTip": "D:\\ISMT programming\\C#\\StudentMarksSystem\\StudentMarksSystem\\Program.cs",
+              "RelativeToolTip": "StudentMarksSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T03:41:53.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SaveStudentDetails.cs",
+              "DocumentMoniker": "D:\\ISMT programming\\C#\\StudentMarksSystem\\StudentMarksSystem\\SaveStudentDetails.cs",
+              "RelativeDocumentMoniker": "StudentMarksSystem\\SaveStudentDetails.cs",
+              "ToolTip": "D:\\ISMT programming\\C#\\StudentMarksSystem\\StudentMarksSystem\\SaveStudentDetails.cs",
+              "RelativeToolTip": "StudentMarksSystem\\SaveStudentDetails.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAgwHQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T03:09:11.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "D:\\ISMT programming\\C#\\StudentMarksSystem\\StudentMarksSystem\\MainMenu.cs",
+              "RelativeDocumentMoniker": "StudentMarksSystem\\MainMenu.cs",
+              "ToolTip": "D:\\ISMT programming\\C#\\StudentMarksSystem\\StudentMarksSystem\\MainMenu.cs",
+              "RelativeToolTip": "StudentMarksSystem\\MainMenu.cs",
+              "ViewState": "AgIAACIAAAAAoXYlalcRwDIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T09:26:31.889Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 377,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

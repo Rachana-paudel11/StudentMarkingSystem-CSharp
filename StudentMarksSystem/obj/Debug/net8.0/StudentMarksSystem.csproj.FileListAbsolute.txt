@@ -1,0 +1,14 @@
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\bin\Debug\net8.0\StudentMarksSystem.exe
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\bin\Debug\net8.0\StudentMarksSystem.deps.json
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\bin\Debug\net8.0\StudentMarksSystem.runtimeconfig.json
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\bin\Debug\net8.0\StudentMarksSystem.dll
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\bin\Debug\net8.0\StudentMarksSystem.pdb
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\obj\Debug\net8.0\StudentMarksSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\obj\Debug\net8.0\StudentMarksSystem.AssemblyInfoInputs.cache
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\obj\Debug\net8.0\StudentMarksSystem.AssemblyInfo.cs
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\obj\Debug\net8.0\StudentMarksSystem.csproj.CoreCompileInputs.cache
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\obj\Debug\net8.0\StudentMarksSystem.dll
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\obj\Debug\net8.0\refint\StudentMarksSystem.dll
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\obj\Debug\net8.0\StudentMarksSystem.pdb
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\obj\Debug\net8.0\StudentMarksSystem.genruntimeconfig.cache
+D:\ISMT programming\C#\StudentMarksSystem\StudentMarksSystem\obj\Debug\net8.0\ref\StudentMarksSystem.dll

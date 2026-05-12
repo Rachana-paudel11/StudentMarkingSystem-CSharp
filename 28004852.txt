@@ -1,0 +1,28 @@
+
+New student's record: 
+Student Number: Rupesh
+Student Number: 28004852
+
+Adding marks: 
+Marks for 1.Module: 45
+Marks for 2.Module: 67
+Marks for 3.Module: 78
+Marks for 4.Module: 76
+Marks for 5.Module: 56
+Marks for 6.Module: 66
+
+Total Marks: 388
+Average Marks: 64.66666666666667
+Status Marks: Pass
+
+Adding marks: 
+Marks for 1.Module: 23
+Marks for 2.Module: 33
+Marks for 3.Module: 45
+Marks for 4.Module: 67
+Marks for 5.Module: 87
+Marks for 6.Module: 65
+
+Total Marks: 708
+Average Marks: 118
+Status Marks: Pass

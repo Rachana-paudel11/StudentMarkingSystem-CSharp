@@ -1,0 +1,16 @@
+
+New student's record: 
+Student Number: kiaa
+Student Number: 50008386
+
+Adding marks: 
+Marks for 1.Module: 66
+Marks for 2.Module: 67
+Marks for 3.Module: 56
+Marks for 4.Module: 54
+Marks for 5.Module: 87
+Marks for 6.Module: 67
+
+Total Marks: 397
+Average Marks: 66.16666666666667
+Status Marks: Pass

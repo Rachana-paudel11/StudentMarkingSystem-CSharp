@@ -1,0 +1,36 @@
+
+New student's record: 
+Student Number: saffff
+Student Number: 98166571
+
+Adding marks: 
+Marks for 1.Module: 22
+Marks for 2.Module: 22
+Marks for 3.Module: 22
+Marks for 4.Module: 22
+Marks for 5.Module: 22
+Marks for 6.Module: 22
+
+Total Marks: 132
+Average Marks: 22
+Status Marks: Fail
+
+Adding marks: 
+Marks for 1.Module: 66
+Marks for 2.Module: 55
+Marks for 3.Module: 55
+Marks for 4.Module: 55
+Marks for 5.Module: 55
+Marks for 6.Module: 55
+
+Total Marks: 473
+Average Marks: 78.83333333333333
+Status Marks: Pass
+
+Updated marks: 
+Updated Marks for 1.Module: 98
+Updated Marks for 2.Module: 34
+Updated Marks for 3.Module: 67
+Updated Marks for 4.Module: 89
+Updated Marks for 5.Module: 56
+Updated Marks for 6.Module: 78

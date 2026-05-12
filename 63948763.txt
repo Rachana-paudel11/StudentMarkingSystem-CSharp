@@ -1,0 +1,44 @@
+New student's record: 
+Student Number: Rachana
+Student Number: 63948763
+
+Adding marks: 
+Marks for 1.Module: 88
+Marks for 2.Module: 87
+Marks for 3.Module: 88
+Marks for 4.Module: 86
+Marks for 5.Module: 89
+Marks for 6.Module: 85
+Marks for 7.Module: 84
+Marks for 8.Module: 83
+Marks for 9.Module: 80
+
+Adding marks: 
+Marks for 1.Module: 87
+Marks for 2.Module: 89
+Marks for 3.Module: 80
+Marks for 4.Module: 88
+Marks for 5.Module: 86
+Marks for 6.Module: 85
+Marks for 7.Module: 84
+Marks for 8.Module: 85
+Marks for 9.Module: 88
+
+Total Marks: 772
+Average Marks: 85.77777777777777
+Status Marks: Pass
+
+Updated marks: 
+Updated Marks for 1.Module: 78
+Updated Marks for 2.Module: 76
+Updated Marks for 3.Module: 79
+Updated Marks for 4.Module: 67
+Updated Marks for 5.Module: 56
+Updated Marks for 6.Module: 76
+Updated Marks for 7.Module: 55
+Updated Marks for 8.Module: 65
+Updated Marks for 9.Module: 68
+
+Updated Total Marks: 620
+Updated Average Marks: 68.88888888888889
+Updated Status Marks: Pass
